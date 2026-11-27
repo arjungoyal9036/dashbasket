@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#F8F5E9"/><stop offset="1" stop-color="#E9E3D0"/></linearGradient>
+    <linearGradient id="shell" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFDF4"/><stop offset="1" stop-color="#E5D7B7"/></linearGradient>
+    <linearGradient id="carton" x1="106" y1="160" x2="299" y2="245" gradientUnits="userSpaceOnUse"><stop stop-color="#C48C58"/><stop offset="1" stop-color="#95663F"/></linearGradient>
+    <filter id="shadow" x="56" y="224" width="288" height="57" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v300H0z"/><circle cx="327" cy="60" r="47" fill="#FFF" opacity=".4"/>
+  <ellipse cx="201" cy="247" rx="128" ry="16" fill="#6C583E" opacity=".16" filter="url(#shadow)"/>
+  <path d="M88 173c6-15 23-24 44-24h137c20 0 37 9 43 24l21 49c5 12-4 24-18 24H85c-14 0-23-12-18-24l21-49Z" fill="url(#carton)"/>
+  <path d="M91 180c17-10 39-15 62-15h133c14 0 27 3 39 9l8 24H82l9-18Z" fill="#D5A36C"/>
+  <path d="m79 198 250 0-12 27H90l-11-27Z" fill="#A7774D"/>
+  <path d="M109 192c2 19 13 28 26 28s23-9 25-28m13 0c2 19 13 28 26 28s23-9 25-28m13 0c2 19 13 28 26 28s23-9 25-28" stroke="#7D563B" stroke-width="4" opacity=".62"/>
+  <path d="M120 159c-12-8-17-25-11-43 5-16 15-27 26-27 12 0 23 11 28 27 5 18 0 35-12 43-9 6-22 6-31 0Z" fill="url(#shell)"/>
+  <path d="M181 156c-12-8-17-25-11-43 5-16 15-27 26-27 12 0 23 11 28 27 5 18 0 35-12 43-9 6-22 6-31 0Z" fill="#C78D5A"/>
+  <path d="M242 159c-12-8-17-25-11-43 5-16 15-27 26-27 12 0 23 11 28 27 5 18 0 35-12 43-9 6-22 6-31 0Z" fill="#B9784C"/>
+  <path d="M151 190c-12-8-17-25-11-43 5-16 15-27 26-27 12 0 23 11 28 27 5 18 0 35-12 43-9 6-22 6-31 0Z" fill="#F3E8D0"/>
+  <path d="M212 190c-12-8-17-25-11-43 5-16 15-27 26-27 12 0 23 11 28 27 5 18 0 35-12 43-9 6-22 6-31 0Z" fill="url(#shell)"/>
+  <path d="M127 104c-3 9-3 18 1 26m60-25c-3 9-3 18 1 26m59-26c-3 9-3 18 1 26m-92 32c-3 8-3 16 1 23m59-23c-3 8-3 16 1 23" stroke="#FFF" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <path d="M97 68c13-10 27-11 40-3-8 14-22 19-40 3Z" fill="#82986B"/>
+</svg>

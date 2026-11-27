@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="400" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#F7EEE5"/><stop offset="1" stop-color="#E8D5C2"/></linearGradient>
+    <radialGradient id="cookie" cx="0" cy="0" r="1" gradientTransform="matrix(89 86 -82 85 154 94)" gradientUnits="userSpaceOnUse"><stop stop-color="#D99A5B"/><stop offset=".65" stop-color="#B8753D"/><stop offset="1" stop-color="#8D502F"/></radialGradient>
+    <filter id="shadow" x="48" y="217" width="304" height="61" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v300H0z"/><circle cx="334" cy="57" r="47" fill="#FFF" opacity=".32"/>
+  <ellipse cx="203" cy="246" rx="135" ry="18" fill="#68412D" opacity=".17" filter="url(#shadow)"/>
+  <circle cx="152" cy="171" r="78" fill="url(#cookie)"/>
+  <path d="M94 158c8-32 34-54 66-58m-55 96c14 21 34 34 60 35" stroke="#E6B77D" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+  <g fill="#633A2B"><ellipse cx="124" cy="131" rx="10" ry="8" transform="rotate(-23 124 131)"/><ellipse cx="172" cy="121" rx="11" ry="8" transform="rotate(18 172 121)"/><ellipse cx="197" cy="159" rx="10" ry="8" transform="rotate(-19 197 159)"/><ellipse cx="151" cy="174" rx="11" ry="9" transform="rotate(12 151 174)"/><ellipse cx="111" cy="189" rx="9" ry="7" transform="rotate(-14 111 189)"/><ellipse cx="174" cy="207" rx="10" ry="8" transform="rotate(23 174 207)"/></g>
+  <circle cx="267" cy="184" r="55" fill="url(#cookie)"/>
+  <path d="M228 153c18-20 43-27 66-20" stroke="#E6B77D" stroke-width="6" stroke-linecap="round" opacity=".68"/>
+  <g fill="#633A2B"><ellipse cx="253" cy="159" rx="8" ry="7"/><ellipse cx="285" cy="159" rx="9" ry="7" transform="rotate(23 285 159)"/><ellipse cx="244" cy="192" rx="9" ry="7" transform="rotate(-18 244 192)"/><ellipse cx="277" cy="200" rx="9" ry="7" transform="rotate(15 277 200)"/></g>
+  <path d="m299 113 46 28-29 53-46-28 29-53Z" fill="#E7C391"/>
+  <path d="m299 113 46 28-12 21-45-28 12-21Z" fill="#573627"/>
+  <path d="m302 124 23 14m-29-5 22 14m-28-5 20 13" stroke="#A56B42" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="322" cy="94" r="3" fill="#A87349"/><circle cx="83" cy="91" r="4" fill="#A87349"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="380" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#FBF0E2"/><stop offset="1" stop-color="#E9D1B6"/></linearGradient>
+    <linearGradient id="crust" x1="105" y1="68" x2="295" y2="239" gradientUnits="userSpaceOnUse"><stop stop-color="#D99653"/><stop offset=".45" stop-color="#B76F3C"/><stop offset="1" stop-color="#82482F"/></linearGradient>
+    <linearGradient id="crumb" x1="145" y1="117" x2="259" y2="212" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF2D7"/><stop offset="1" stop-color="#EBC894"/></linearGradient>
+    <filter id="shadow" x="60" y="211" width="286" height="67" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="10"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v300H0z"/><circle cx="65" cy="62" r="48" fill="#FFF" opacity=".3"/>
+  <ellipse cx="202" cy="243" rx="129" ry="20" fill="#6E432C" opacity=".18" filter="url(#shadow)"/>
+  <path d="M75 201c-2-37 22-92 59-120 40-31 97-30 135 0 37 29 58 80 53 119-5 34-35 47-73 47H140c-39 0-62-14-65-46Z" fill="url(#crust)"/>
+  <path d="M104 180c12-24 31-48 53-63m-25 83c17-30 45-58 73-73m-36 93c22-32 50-56 77-68" stroke="#F0C187" stroke-width="9" stroke-linecap="round"/>
+  <path d="M179 123c18-14 44-14 62 1 21 18 28 49 20 76-7 22-25 38-48 40-24 2-44-11-53-33-11-27-5-63 19-84Z" fill="url(#crumb)" stroke="#D59557" stroke-width="9"/>
+  <circle cx="186" cy="162" r="5" fill="#D4AA79"/><circle cx="216" cy="150" r="6" fill="#D4AA79"/><circle cx="238" cy="177" r="4" fill="#D4AA79"/><circle cx="197" cy="201" r="5" fill="#D4AA79"/><circle cx="225" cy="218" r="4" fill="#D4AA79"/><circle cx="174" cy="185" r="3" fill="#D4AA79"/>
+  <path d="M119 118c14-16 27-27 42-34" stroke="#F5D6A9" stroke-width="4" stroke-linecap="round" opacity=".8"/>
+  <path d="M304 78c13-10 26-10 37-2-8 13-21 17-37 2Z" fill="#789260"/><path d="M304 79c11-3 21-4 31-2" stroke="#DAE4BF" stroke-width="2"/>
+</svg>

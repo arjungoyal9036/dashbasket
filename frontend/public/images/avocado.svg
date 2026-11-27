@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="20" y1="0" x2="380" y2="300" gradientUnits="userSpaceOnUse"><stop stop-color="#F4F5E7"/><stop offset="1" stop-color="#DBE6C7"/></linearGradient>
+    <linearGradient id="skin" x1="94" y1="50" x2="268" y2="253" gradientUnits="userSpaceOnUse"><stop stop-color="#638854"/><stop offset="1" stop-color="#294F3A"/></linearGradient>
+    <linearGradient id="flesh" x1="167" y1="92" x2="271" y2="228" gradientUnits="userSpaceOnUse"><stop stop-color="#D5E99A"/><stop offset="1" stop-color="#86B65F"/></linearGradient>
+    <filter id="shadow" x="64" y="215" width="278" height="60" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="9"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h400v300H0z"/><circle cx="328" cy="69" r="48" fill="#FFF" opacity=".3"/>
+  <ellipse cx="208" cy="242" rx="118" ry="17" fill="#36543C" opacity=".17" filter="url(#shadow)"/>
+  <path d="M109 202c-32-37-23-91 4-126 23-29 47-57 71-55 27 2 47 35 67 66 24 37 39 80 17 116-18 30-56 49-96 43-25-4-48-19-63-44Z" fill="url(#skin)"/>
+  <path d="M131 187c-22-29-11-69 9-99 18-27 34-48 48-47 18 2 34 31 50 58 20 33 31 66 14 93-14 23-42 36-71 32-20-3-38-16-50-37Z" fill="url(#flesh)"/>
+  <path d="M239 117c-7-23-6-53 9-73 17-23 44-21 60 2 16 24 18 54 14 81-5 35-20 63-44 66-24 3-42-25-39-76Z" fill="#385B3B"/>
+  <path d="M253 117c-5-20-4-45 8-61 11-16 26-14 36 3 12 19 13 44 10 64-4 24-12 43-25 45-16 2-26-20-29-51Z" fill="#D9E8A2"/>
+  <ellipse cx="282" cy="147" rx="15" ry="17" fill="#A66D3F"/><ellipse cx="277" cy="141" rx="5" ry="5" fill="#D7A36A" opacity=".8"/>
+  <path d="M139 94c13-21 29-35 45-41" stroke="#A3BD79" stroke-width="5" stroke-linecap="round" opacity=".72"/>
+  <path d="M87 228c17 10 40 14 57 11" stroke="#FFF" stroke-width="3" stroke-linecap="round" opacity=".44"/>
+  <path d="M67 89c13-8 25-8 34 0-10 9-22 12-34 0Z" fill="#7B9C5D"/><path d="M335 219c11-10 22-12 33-5-8 11-19 15-33 5Z" fill="#7B9C5D"/>
+</svg>
