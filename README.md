@@ -81,6 +81,70 @@ The hero, product cards, and basket use original local SVG grocery illustrations
 in `frontend\public\images`. They are included with the project and require no
 image API key or external image-generation service.
 
+## Run with Docker Compose
+
+Requires Docker Engine and the Docker Compose plugin. Copy `.env.example` to
+`.env` and add your Gemini key if you want chatbot responses:
+
+```powershell
+Copy-Item .env.example .env
+```
+
+```dotenv
+GEMINI_API_KEY=your-gemini-api-key
+GEMINI_CHAT_MODEL=gemini-3.5-flash
+DASHBASKET_PORT=8080
+```
+
+Build and start the frontend and API:
+
+```powershell
+docker compose up --build -d
+docker compose ps
+```
+
+Open http://localhost:8080. The frontend is served by Nginx, which proxies API
+requests to FastAPI; the API container is not exposed directly to the host.
+SQLite databases are stored in the `dashbasket-data` Docker volume and survive
+container rebuilds and restarts.
+
+To inspect logs or stop the services:
+
+```powershell
+docker compose logs -f
+docker compose down
+```
+
+`docker compose down` keeps the database volume. To permanently delete the
+stored demo data as well, run `docker compose down --volumes`.
+
+### Deploy the Compose app on an Azure VM
+
+Create an Ubuntu VM, allow inbound TCP port 80 in its Network Security Group,
+and install Docker Engine with the Compose plugin. Then connect over SSH and
+run:
+
+```bash
+git clone https://github.com/arjungoyal9036/dashbasket.git
+cd dashbasket
+cp .env.example .env
+nano .env
+```
+
+Set `DASHBASKET_PORT=80` and your `GEMINI_API_KEY` in `.env`, then start the
+stack:
+
+```bash
+sudo docker compose up --build -d
+sudo docker compose ps
+sudo docker compose logs -f
+```
+
+Open `http://YOUR_VM_PUBLIC_IP`. Keep `.env` private. The SQLite volume
+persists across container replacements; back it up before replacing the VM.
+For HTTPS, point a domain to the VM and put a TLS reverse proxy such as Caddy
+or Nginx in front of the Compose frontend.
+
 ## Service boundaries
 
 | Service | API prefix | Own database | Responsibility |
